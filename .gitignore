@@ -1,0 +1,29 @@
+# --- Gradle / build ---
+.gradle/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.log
+
+# --- Configuración local (crítico) ---
+local.properties
+
+# --- IDE ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+
+# --- Firma y secretos (NUNCA al repo) ---
+*.keystore
+*.jks
+key.properties
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
